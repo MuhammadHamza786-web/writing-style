@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+DE+SAS:wght@100..400&display=swap');
+
+@font-face {
+    font-family: ham;
+    src: url(font/Oregano/Oregano-Regular.ttf);
+}
+
+h1{
+    font-style: italic;
+    font-weight: bolder;
+    text-align: left;
+    text-transform: lowercase;
+    text-decoration:underline;
+    text-indent: 100px;
+
+}
+
+p{
+  font-family: "Playwrite DE SAS", cursive;
+  
+}
+p.para{
+font-family: ham;
+line-height: 50px;
+  word-spacing: 10px;
+  letter-spacing: 5px;
+}
